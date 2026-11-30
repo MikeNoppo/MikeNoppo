@@ -1,6 +1,7 @@
 import json
 import subprocess
 import sys
+import time
 from datetime import date
 from itertools import groupby
 from pathlib import Path
@@ -44,7 +45,7 @@ def summarize(calendar):
     weekly_counts = [sum(day["contributionCount"] for day in week) for week in weeks]
     total = sum(weekly_counts)
     if total != calendar["totalContributions"]:
-        raise ValueError("The contribution total does not match the daily counts")
+        raise ValueError(f"GitHub contribution total {calendar['totalContributions']} differs from daily sum {total}")
 
     active = [day["contributionCount"] > 0 for day in days]
     streaks = [sum(group) for is_active, group in groupby(active) if is_active]
@@ -145,7 +146,14 @@ def render(activity, mobile):
 
 
 def main(login):
-    activity = summarize(get_calendar(login))
+    for attempt in range(3):
+        calendar = get_calendar(login)
+        total = sum(day["contributionCount"] for week in calendar["weeks"] for day in week["contributionDays"])
+        if total == calendar["totalContributions"] or attempt == 2:
+            activity = summarize(calendar)
+            break
+        print(f"GitHub returned total {calendar['totalContributions']} and daily sum {total}; retrying", flush=True)
+        time.sleep(5 * (attempt + 1))
     assets = Path(__file__).resolve().parents[1] / "assets"
     for name, mobile in [("github-activity.svg", False), ("github-activity-mobile.svg", True)]:
         (assets / name).write_text(render(activity, mobile), encoding="utf-8")
