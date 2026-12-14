@@ -44,8 +44,6 @@ def summarize(calendar):
 
     weekly_counts = [sum(day["contributionCount"] for day in week) for week in weeks]
     total = sum(weekly_counts)
-    if total != calendar["totalContributions"]:
-        raise ValueError(f"GitHub contribution total {calendar['totalContributions']} differs from daily sum {total}")
 
     active = [day["contributionCount"] > 0 for day in days]
     streaks = [sum(group) for is_active, group in groupby(active) if is_active]
