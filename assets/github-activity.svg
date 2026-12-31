@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="896" height="288" viewBox="0 0 896 288" role="img" aria-labelledby="title desc">
   <title id="title">GitHub activity in the last 12 months</title>
-  <desc id="desc">11,355 contributions, 329 active days, 602 contributions in the busiest week, and a longest streak of 56 days.</desc>
+  <desc id="desc">11,731 contributions, 330 active days, 602 contributions in the busiest week, and a longest streak of 56 days.</desc>
   <style>
     text { font-family: Arial, Helvetica, sans-serif; fill: #f2f2f2; }
     .label { fill: #bcbcbc; font-family: monospace; font-size: 12px; letter-spacing: .65px; }
@@ -14,7 +14,7 @@
   <path d="M.5 .5H895.5V287.5H.5Z" fill="none" stroke="#595959"/>
   <path d="M298 30V170 M32 194H864" fill="none" stroke="#3e3e3e"/>
   <text class="label" x="32" y="47">LAST 12 MONTHS</text>
-  <text x="30" y="114" font-size="60" font-weight="700" letter-spacing="-1.5">11,355</text>
+  <text x="30" y="114" font-size="60" font-weight="700" letter-spacing="-1.5">11,731</text>
   <text x="32" y="145" font-size="20">Total contributions</text>
   <text class="label" x="326" y="47">WEEKLY CONTRIBUTIONS</text>
 <path d="M326 145H864" stroke="#3e3e3e"/>
@@ -71,11 +71,11 @@
 <rect x="814.67" y="98.55" width="7.31" height="46.45" fill="#8c8c8c"/>
 <rect x="824.82" y="103.73" width="7.31" height="41.27" fill="#8c8c8c"/>
 <rect x="834.97" y="91.60" width="7.31" height="53.40" fill="#8c8c8c"/>
-<rect x="845.12" y="93.10" width="7.31" height="51.90" fill="#8c8c8c"/>
-<rect x="855.27" y="92.69" width="7.31" height="52.31" fill="#8c8c8c"/>
+<rect x="845.12" y="64.50" width="7.31" height="80.50" fill="#8c8c8c"/>
+<rect x="855.27" y="70.08" width="7.31" height="74.92" fill="#8c8c8c"/>
 <text class="label" x="326" y="169">DEC 2025</text>
 <text class="label" x="864" y="169" text-anchor="end">DEC 2026</text>
-  <text class="value" x="32" y="237">329</text>
+  <text class="value" x="32" y="237">330</text>
 <text class="label" x="32" y="263">ACTIVE DAYS</text>
 <path d="M298.333 212V270" stroke="#3e3e3e"/>
 <text class="value" x="309.333" y="237">602</text>
