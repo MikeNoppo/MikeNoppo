@@ -74,7 +74,7 @@
 <rect x="367.37" y="165.10" width="4.89" height="58.90" fill="#8c8c8c"/>
 <rect x="374.16" y="169.18" width="4.89" height="54.82" fill="#8c8c8c"/>
 <text class="label" x="20" y="248">DEC 2025</text>
-<text class="label" x="380" y="248" text-anchor="end">DEC 2026</text>
+<text class="label" x="380" y="248" text-anchor="end">JAN 2027</text>
   <text class="value" x="20" y="307">330</text>
 <text class="label" x="20" y="330">ACTIVE DAYS</text>
 <path d="M129 285V338" stroke="#3e3e3e"/>
